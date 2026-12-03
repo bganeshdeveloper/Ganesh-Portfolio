@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ganesh Bandaru | Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Ganesh Bandaru - Full Stack Developer building modern, responsive and scalable web apps with React, Next.js and Node.js."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="nav" id="top">
+      <div class="container nav-in">
+        <a href="#home" class="logo"
+          ><span class="logo-mark">GB</span
+          ><span
+            ><b>Ganesh Bandaru</b><small>Full Stack Developer</small></span
+          ></a
+        >
+        <nav id="menu" class="menu">
+          <a href="#home" class="active">Home</a><a href="#about">About</a
+          ><a href="#services">Services</a> <a href="#projects">Projects</a
+          ><a href="#testimonials">Testimonials</a
+          ><a href="#contact">Contact</a>
+          <a href="#contact" class="btn btn-primary menu-cta"
+            >Hire Me <i class="fa-solid fa-arrow-up-right-from-square"></i
+          ></a>
+        </nav>
+        <div class="nav-actions">
+          <button id="theme" class="icon-btn" aria-label="Toggle theme">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <a href="#contact" class="btn btn-primary hide-m"
+            >Hire Me <i class="fa-solid fa-arrow-up-right-from-square"></i
+          ></a>
+          <button id="burger" class="icon-btn burger" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="container hero-in">
+        <div class="hero-text">
+          <p class="wave">👋 Hello, I'm</p>
+          <h1>Ganesh <span class="grad">Bandaru</span></h1>
+          <h2>Full Stack Developer</h2>
+          <p class="lead">
+            I build modern, responsive and scalable web applications using
+            React, Next.js, Node.js and modern technologies that solve real
+            business problems.
+          </p>
+          <div class="btn-row">
+            <a href="#contact" class="btn btn-primary"
+              >Hire Me <i class="fa-solid fa-arrow-right"></i
+            ></a>
+            <a href="assets/Ganesh-Resume.pdf" class="btn btn-outline" download
+              >Download Resume <i class="fa-solid fa-download"></i
+            ></a>
+          </div>
+          <ul class="stats">
+            <li>
+              <i class="fa-solid fa-briefcase"></i>
+              <div><b data-count="2">2</b>+<span>Years Experience</span></div>
+            </li>
+            <li>
+              <i class="fa-solid fa-cubes"></i>
+              <div>
+                <b data-count="15">15</b>+<span>Projects Completed</span>
+              </div>
+            </li>
+            <li>
+              <i class="fa-solid fa-users"></i>
+              <div><b data-count="10">10</b>+<span>Happy Clients</span></div>
+            </li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <div class="blob"></div>
+          <img
+            class="hero-img"
+            src="assets/ganesh-hero.jpg"
+            alt="Ganesh Bandaru"
+            onerror="
+              this.src =
+                'data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 480%22><rect width=%22400%22 height=%22480%22 fill=%22none%22/><circle cx=%22200%22 cy=%22150%22 r=%2270%22 fill=%22%23ffffff33%22/><rect x=%2290%22 y=%22240%22 width=%22220%22 height=%22240%22 rx=%22100%22 fill=%22%23ffffff22%22/></svg>'
+            "
+          />
+          <span class="chip c1"
+            ><i class="devicon-react-original colored"></i
+          ></span>
+          <span class="chip c2"
+            ><i class="devicon-nodejs-plain colored"></i
+          ></span>
+          <span class="chip c3"><i class="devicon-nextjs-plain"></i></span>
+          <span class="chip c4"
+            ><i class="devicon-typescript-plain colored"></i
+          ></span>
+          <p class="tagline">Turning Ideas<br />Into Real<br />Applications</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="tech card">
+        <div class="tech-title">
+          <i class="fa-solid fa-rocket"></i>
+          <h3>Technologies I Work With</h3>
+        </div>
+        <ul class="tech-list">
+          <li><i class="devicon-react-original colored"></i>React</li>
+          <li><i class="devicon-nextjs-plain"></i>Next.js</li>
+          <li><i class="devicon-nodejs-plain colored"></i>Node.js</li>
+          <li><i class="devicon-typescript-plain colored"></i>TypeScript</li>
+          <li><i class="devicon-javascript-plain colored"></i>JavaScript</li>
+          <li><i class="devicon-express-original"></i>Express</li>
+          <li><i class="devicon-mongodb-plain colored"></i>MongoDB</li>
+          <li><i class="devicon-mysql-plain colored"></i>MySQL</li>
+          <li><i class="devicon-git-plain colored"></i>Git</li>
+          <li><i class="devicon-github-original"></i>GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section container services" id="services">
+      <div class="services-intro">
+        <p class="eyebrow">My Services</p>
+        <h2 class="title">What I Can Do<br />For You</h2>
+        <p class="muted">
+          End-to-end web development services to turn your ideas into powerful,
+          high-quality digital solutions.
+        </p>
+        <a href="#services" class="btn btn-primary btn-sm"
+          >View All Services <i class="fa-solid fa-arrow-right"></i
+        ></a>
+      </div>
+      <div class="svc-grid">
+        <article class="svc s1">
+          <i class="fa-solid fa-code"></i>
+          <h4>Web Development</h4>
+          <p>Responsive, fast and SEO-friendly websites and web apps.</p>
+        </article>
+        <article class="svc s2">
+          <i class="fa-solid fa-mobile-screen"></i>
+          <h4>Frontend Development</h4>
+          <p>
+            Modern and interactive UI using React, Next.js and best practices.
+          </p>
+        </article>
+        <article class="svc s3">
+          <i class="fa-solid fa-server"></i>
+          <h4>Backend Development</h4>
+          <p>
+            Robust and secure APIs with Node.js, Express and database
+            integration.
+          </p>
+        </article>
+        <article class="svc s4">
+          <i class="fa-solid fa-layer-group"></i>
+          <h4>UI/UX Design</h4>
+          <p>Clean, user-friendly and conversion-focused interface designs.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container about" id="about">
+      <div class="about-img">
+        <div class="about-bg"></div>
+        <img
+          src="assets/ganesh-about.jpg"
+          alt="Ganesh working on a laptop"
+          onerror="
+            this.style.background = 'linear-gradient(135deg,#c9b8ff,#7c3aed)';
+            this.removeAttribute('src');
+          "
+        />
+      </div>
+      <div class="about-text">
+        <p class="eyebrow right">About Me</p>
+        <h2 class="title">
+          A Passionate Developer<br />Focused on Building
+          <span class="grad">Real Solutions.</span>
+        </h2>
+        <p class="muted">
+          I'm a Full Stack Developer with 2+ years of experience in building web
+          applications. I specialize in creating clean, scalable and
+          user-friendly solutions using modern technologies. I enjoy turning
+          requirements into practical, high-performing products that deliver
+          real value to clients.
+        </p>
+        <ul class="pills">
+          <li><i class="fa-solid fa-circle-check"></i>Clean Code</li>
+          <li><i class="fa-solid fa-circle-check"></i>Responsive Design</li>
+          <li><i class="fa-solid fa-circle-check"></i>Performance Focused</li>
+          <li><i class="fa-solid fa-circle-check"></i>Client Satisfaction</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="head-row">
+        <div>
+          <p class="eyebrow">My Work</p>
+          <h2 class="title">Featured Projects</h2>
+        </div>
+        <a href="#projects" class="btn btn-outline btn-sm"
+          >View All Projects <i class="fa-solid fa-arrow-right"></i
+        ></a>
+      </div>
+      <div class="proj-grid">
+        <article class="proj card">
+          <div class="shot shot1">
+            <b>Industrial<br />Products Platform</b
+            ><i class="fa-solid fa-headphones"></i
+            ><span class="tag">Industrial</span>
+          </div>
+          <h4>Bhavani Agencies</h4>
+          <p>
+            Industrial products platform with a role-based admin console, public
+            website and Node.js/MySQL APIs.
+          </p>
+          <div class="proj-foot">
+            <span><i class="devicon-nextjs-plain"></i>Next.js</span
+            ><span><i class="devicon-nodejs-plain colored"></i>Node.js</span
+            ><span><i class="devicon-mysql-plain colored"></i>MySQL</span
+            ><a href="#" class="go" aria-label="Open project"
+              ><i class="fa-solid fa-arrow-up-right-from-square"></i
+            ></a>
+          </div>
+        </article>
+        <article class="proj card">
+          <div class="shot shot2">
+            <div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="tag">Admin Panel</span>
+          </div>
+          <h4>NammaVidya Admin Panel</h4>
+          <p>
+            EdTech admin panel with 30+ modules, device auth, HMAC-signed
+            requests, 2FA and an Electron desktop app.
+          </p>
+          <div class="proj-foot">
+            <span><i class="devicon-react-original colored"></i>React</span
+            ><span><i class="devicon-vitejs-plain colored"></i>Vite</span
+            ><span
+              ><i class="devicon-electron-original colored"></i>Electron</span
+            ><a href="#" class="go" aria-label="Open project"
+              ><i class="fa-solid fa-arrow-up-right-from-square"></i
+            ></a>
+          </div>
+        </article>
+        <article class="proj card">
+          <div class="shot shot3">
+            <b>Product Reviews<br />&amp; Top Deals</b
+            ><i class="fa-solid fa-headphones"></i
+            ><span class="tag">Affiliate Blog</span>
+          </div>
+          <h4>NamShop Affiliate Site</h4>
+          <p>
+            Product review and affiliate platform with rich text editor, star
+            ratings and category management.
+          </p>
+          <div class="proj-foot">
+            <span><i class="devicon-nextjs-plain"></i>Next.js</span
+            ><span><i class="devicon-react-original colored"></i>React</span
+            ><span
+              ><i class="devicon-tailwindcss-original colored"></i
+              >Tailwind</span
+            ><a href="#" class="go" aria-label="Open project"
+              ><i class="fa-solid fa-arrow-up-right-from-square"></i
+            ></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container process-sec" id="process">
+      <div class="center-head">
+        <p class="eyebrow">How I Work</p>
+        <h2 class="title">My Development Process</h2>
+        <p class="muted">
+          A simple, transparent workflow from the first call to launch day and
+          beyond.
+        </p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <div class="step-ic">
+            <i class="fa-solid fa-magnifying-glass"></i
+            ><span class="step-n">1</span>
+          </div>
+          <h4>Understand</h4>
+          <p>Gather requirements and project goals.</p>
+        </li>
+        <li class="step">
+          <div class="step-ic">
+            <i class="fa-solid fa-pen-ruler"></i><span class="step-n">2</span>
+          </div>
+          <h4>Plan &amp; Design</h4>
+          <p>Create a clear plan and UI/UX design.</p>
+        </li>
+        <li class="step">
+          <div class="step-ic">
+            <i class="fa-solid fa-code"></i><span class="step-n">3</span>
+          </div>
+          <h4>Develop</h4>
+          <p>Build with clean, scalable code.</p>
+        </li>
+        <li class="step">
+          <div class="step-ic">
+            <i class="fa-solid fa-flask"></i><span class="step-n">4</span>
+          </div>
+          <h4>Test</h4>
+          <p>Ensure quality, performance and security.</p>
+        </li>
+        <li class="step">
+          <div class="step-ic">
+            <i class="fa-solid fa-rocket"></i><span class="step-n">5</span>
+          </div>
+          <h4>Deploy &amp; Support</h4>
+          <p>Launch smoothly and provide ongoing support.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="container testi-wrap" id="testimonials">
+      <div class="testi">
+        <div class="testi-intro">
+          <p class="eyebrow">Client Testimonials</p>
+          <h2 class="title">What Clients Say<br />About My Work</h2>
+          <p class="muted">
+            Trusted by clients for quality, reliability and on-time delivery.
+          </p>
+          <div class="arrows">
+            <button class="arrow" id="prev" aria-label="Previous testimonial">
+              <i class="fa-solid fa-arrow-left"></i></button
+            ><button class="arrow" id="next" aria-label="Next testimonial">
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+        <div class="slider-col">
+          <div class="slider" id="slider">
+            <figure class="t-card">
+              <i class="fa-solid fa-quote-left q"></i>
+              <div class="stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote>
+                Ganesh delivered a high-quality, responsive website with great
+                attention to detail. Communication was smooth and the project
+                was completed on time. Highly recommended!
+              </blockquote>
+              <figcaption>
+                <img
+                  src="assets/client1.jpg"
+                  alt="Rahul Sharma"
+                  onerror="
+                    this.outerHTML = '<span class=&quot;av&quot;>RS</span>'
+                  "
+                />
+                <div><b>Rahul Sharma</b><span>CEO, TechVista</span></div>
+              </figcaption>
+            </figure>
+            <figure class="t-card">
+              <i class="fa-solid fa-quote-left q"></i>
+              <div class="stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote>
+                Excellent work! The admin panel and blog system were built
+                exactly as we needed. Professional, skilled and very supportive
+                throughout the project.
+              </blockquote>
+              <figcaption>
+                <img
+                  src="assets/client2.jpg"
+                  alt="Priya Reddy"
+                  onerror="
+                    this.outerHTML = '<span class=&quot;av&quot;>PR</span>'
+                  "
+                />
+                <div><b>Priya Reddy</b><span>Founder, BlogHub</span></div>
+              </figcaption>
+            </figure>
+            <figure class="t-card">
+              <i class="fa-solid fa-quote-left q"></i>
+              <div class="stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote>
+                Clean code, fast delivery and a great eye for design. Our
+                storefront now loads quickly and converts better than before.
+              </blockquote>
+              <figcaption>
+                <span class="av">AK</span>
+                <div><b>Anil Kumar</b><span>Owner, ShopNest</span></div>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="dots" id="dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="cta" id="contact">
+        <div class="cta-text">
+          <p class="eyebrow light">Get In Touch</p>
+          <h2>Let's Work Together</h2>
+          <p>
+            Have a project in mind? I'd love to hear about it and help you build
+            the right solution.
+          </p>
+          <ul class="contact-list">
+            <li>
+              <i class="fa-solid fa-envelope"></i>bganesh.developer@gmail.com
+            </li>
+            <li><i class="fa-solid fa-phone"></i>+91 83100 39647</li>
+            <li><i class="fa-solid fa-location-dot"></i>Bangalore, India</li>
+          </ul>
+        </div>
+        <img
+          class="laptop"
+          src="assets/ganesh-about.jpg"
+          alt="Ganesh Bandaru working on his laptop"
+          loading="lazy"
+        />
+        <form
+          class="form"
+          id="form"
+          action="https://formsubmit.co/bganesh.developer@gmail.com"
+          method="POST"
+          novalidate
+        >
+          <input
+            type="text"
+            name="_honey"
+            tabindex="-1"
+            autocomplete="off"
+            style="display: none"
+            aria-hidden="true"
+          />
+          <input
+            type="hidden"
+            name="_subject"
+            value="New portfolio enquiry"
+          /><input type="hidden" name="_captcha" value="false" /><input
+            type="hidden"
+            name="_template"
+            value="table"
+          /><input type="hidden" name="_next" value="" />
+          <div class="f-row">
+            <input
+              name="name"
+              placeholder="Your Name"
+              required
+              aria-label="Your Name"
+            /><input
+              name="email"
+              type="email"
+              placeholder="Your Email"
+              required
+              aria-label="Your Email"
+            />
+          </div>
+          <select name="project_type" aria-label="Project Type">
+            <option value="">Project Type</option>
+            <option>Website</option>
+            <option>Web App</option>
+            <option>Admin Panel</option>
+            <option>E-Commerce</option>
+            <option>Other</option>
+          </select>
+          <textarea
+            name="message"
+            rows="3"
+            placeholder="Your Message"
+            required
+            aria-label="Your Message"
+          ></textarea>
+          <button class="btn btn-primary w100" type="submit">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container foot-grid">
+        <div class="foot-brand">
+          <a href="#home" class="logo"
+            ><span class="logo-mark">GB</span
+            ><span
+              ><b>Ganesh Bandaru</b><small>Full Stack Developer</small></span
+            ></a
+          >
+          <p>
+            I build modern, fast and scalable web applications with React,
+            Next.js and Node.js.
+          </p>
+          <div class="social">
+            <a href="#" aria-label="LinkedIn"
+              ><i class="fa-brands fa-linkedin-in"></i></a
+            ><a href="#" aria-label="GitHub"
+              ><i class="fa-brands fa-github"></i></a
+            ><a href="#" aria-label="YouTube"
+              ><i class="fa-brands fa-youtube"></i></a
+            ><a href="#" aria-label="Twitter"
+              ><i class="fa-brands fa-x-twitter"></i></a
+            ><a href="#" aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+        <nav class="foot-col" aria-label="Quick links">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+          </ul>
+        </nav>
+        <div class="foot-col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">Frontend Development</a></li>
+            <li><a href="#services">Backend Development</a></li>
+            <li><a href="#services">UI/UX Design</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h5>Contact</h5>
+          <ul class="foot-contact">
+            <li>
+              <i class="fa-solid fa-envelope"></i
+              ><a href="mailto:bganesh.developer@gmail.com"
+                >bganesh.developer@gmail.com</a
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i
+              ><a href="tel:+918310039647">+91 83100 39647</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i
+              ><span>Bangalore, India</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="container foot-bottom">
+        <span>© 2026 Ganesh Bandaru. All rights reserved.</span
+        ><span
+          >Built with <i class="fa-solid fa-heart"></i> using React &amp;
+          Node.js</span
+        >
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
